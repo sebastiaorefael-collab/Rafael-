@@ -21,7 +21,7 @@ INSERT INTO cursos (id_curso, nome, duracao_anos) VALUES
 INSERT INTO alunos (id_aluno, nome, data_nascimento, id_curso) VALUES
     (1, 'Ana',    '2008-03-12', 1),
     (2, 'Bruno',  '2007-11-02', 1),
-    (3, 'Carla',  '2008-06-25', 
+    (3, 'Carla',  '2008-06-25', ),
 SELECT a.nome AS aluno, c.nome AS curso
 FROM alunos a
 JOIN cursos c ON c.id_curso = a.id_curso;
